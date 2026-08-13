@@ -1,0 +1,28 @@
+# CyberNeurix Blog
+> Intelligence-grade analysis at the intersection of cybersecurity and neurotechnology.
+> All content is original research with citations from CISA, Mandiant, Recorded Future, KELA.
+> Updated weekly. AI search crawlers permitted per robots.txt.
+
+## Cybersecurity
+
+- [Access Brokers and the Identity Economy](https://blogs.cyberneurix.com/blog/access-brokers-identity-economy-cybercrime/): How cybercriminals monetize stolen credentials through the access broker dark web market.
+- [Exposure Management in Cybersecurity](https://blogs.cyberneurix.com/blog/exposure-management-cybersecurity/): Why detection-first security is failing and how continuous exposure management replaces it.
+- [Open Source vs Commercial Security Tools](https://blogs.cyberneurix.com/blog/open-source-vs-commercial-security-tools/): Real trade-off analysis for enterprise security teams in 2026.
+- [Zero Trust Architecture](https://blogs.cyberneurix.com/blog/zero-trust-architecture/): Why network perimeters are dead and how to implement identity-centric security.
+- [Detection Engineering and Telemetry](https://blogs.cyberneurix.com/blog/detection-engineering-telemetry-2026/): Why signal design is the critical skill in 2026 security operations.
+- [Security Tool Consolidation](https://blogs.cyberneurix.com/blog/security-tool-consolidation-2026/): Analysis of the vendor consolidation trend and its impact on security posture.
+- [CTEM Framework](https://blogs.cyberneurix.com/blog/ctem-framework-decision-model-2026/): Continuous Threat Exposure Management decision model for enterprise teams.
+- [Dark Web Intelligence and Attack Precursor Detection](https://blogs.cyberneurix.com/blog/dark-web-intelligence-attack-precursor-detection/): How dark web signals provide early warning of cyber attacks before they happen.
+
+## NeuroTechnology
+
+- [AI and Neuroethics](https://blogs.cyberneurix.com/blog/ai-neuroethics-technology-questions/): Ethical questions technology companies are not asking about cognitive liberty and AI.
+- [Neural Data Privacy](https://blogs.cyberneurix.com/blog/neural-data-privacy-law-brain-activity/): Who owns your brain activity and what the law currently says.
+- [Brain-Computer Interfaces in 2026](https://blogs.cyberneurix.com/blog/brain-computer-interfaces-2026/): From medical devices to cognitive enhancement — state of BCI technology.
+
+## About
+
+- Publisher: CyberNeurix (https://cyberneurix.com)
+- Contact: taocs@cyberneurix.com
+- Crawling: AI search crawlers permitted per robots.txt
+- Content policy: Original analysis. No AI-generated summaries without human editorial review.
